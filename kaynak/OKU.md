@@ -11,7 +11,7 @@ geldiğini göstermek ve önceki hesapları yeniden üretebilmek için burada.
 |---|---|---|
 | `ay-inis-navigatoru/` | Önceki Python hesap projesi (`lunar_nav`): ufuk, efemeris, görünürlük, aday tarama, NASA doğrulaması, testler, belgeler | 9–14 Kasım 2026 |
 | `ay-inis-navigatoru/data/cache/` | Bölge başına 20 m/piksel LOLA arazi parçaları ve saatlik efemeris önbellekleri (bu projede yok; buradaki 80 m arazinin daha ince karşılığı) | 9–13 Kasım 2026 |
-| `tasarim/` | Önceki arayüz projesi: tasarım ve devir notları, demo akışı, rakam denetimi (`prototip/check_numbers.py`) | 12–14 Kasım 2026 |
+| `tasarim/` | Önceki arayüz projesi: demo akışı, rakam listesi ve rakam denetimi (`prototip/check_numbers.py`) | 12–14 Kasım 2026 |
 | `tasarim/prototip/src/` | Arayüzün, bu projedeki `arayuz/src`'nin türetildiği ilk hali | 12–14 Kasım 2026 |
 | `tasarim/veri/` | Önceki veri seti: 20 m arazi ve USGS resmi bölge sınırlarıyla hesaplanmış 54 nokta, 2026–2028 | 12–14 Kasım 2026 |
 | `tasarim/blender/` | Tanıtım videosunun Blender betikleri, sahne verisi ve kareleri (videonun kendisi `arayuz/medya/` altında) | 13 Kasım 2026 |
